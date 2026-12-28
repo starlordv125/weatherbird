@@ -2,4 +2,4 @@
 
 cargo build --release
 
-sha256sum /target/release/weatherbird
+sha256sum ./target/release/weatherbird
