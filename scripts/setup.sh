@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Install jq
-apt install jq -y
+apt update && apt install jq -y
 
 # Create $RELEASE variable
 RELEASE=$(curl -X 'GET' 'https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/latest' -H 'accept: application/json' | (TEMPVAR=$(jq -r '.id');echo $(($TEMPVAR + 1))))
