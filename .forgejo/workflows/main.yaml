@@ -12,7 +12,7 @@ jobs:
     # CHANGE THESE WHEN PUSHING TO MAIN
     # +1 to RELEASE temp
     # TODO: Automate release number
-      VERSION: "0.7.0-2"
+      VERSION: "0.7.0-3"
       MESSAGE: "This is a recomp of weatherbird and is also being used to start fresh with more development, sha256sum will be used after the compilation which can be viewed and compared to the binary downloaded to ensure it is true to the source code."
       #RELEASE: Check scripts/setup.sh
       API_KEY: ${{ secrets.API_KEY }}

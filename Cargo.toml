@@ -1,6 +1,6 @@
 [package]
 name = "weatherbird"
-version = "0.7.0"
+version = "0.7.0-3"
 edition = "2024"
 authors = [
     "Cameron Reynolds <cameron@starlordv125.net>",
@@ -30,7 +30,8 @@ panic = "abort"
 
 [package.metadata.generate-rpm]
 optional = "true"
-release = 1
+version = "0.7.0"
+release = 3
 require-sh = false
 assets = [
     { source = "target/release/weatherbird", dest = "/bin/weatherbird", mode = "755" },
