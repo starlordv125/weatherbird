@@ -22,7 +22,7 @@ curl -X 'POST' \
 "prerelease": false,
 "tag_name": '"v$VERSION"',
 "target_commitish": "main"
-}"
+}'
 
 # Upload binary
 curl -X 'POST' \
