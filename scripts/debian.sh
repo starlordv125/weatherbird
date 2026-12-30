@@ -7,7 +7,7 @@ Priority: optional
 Maintainer: Cameron Reynolds <cameron@starlordv125.net>
 Homepage: https://forgejo.starlordv125.net/starlordv125/weatherbird
 Package: weatherbird
-Version: $VERSION-1
+Version: $VERSION
 Architecture: amd64
 Depends:
 Description: A simple weather program written in Rust.

@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Create $RELEASE variable
+RELEASE=$(curl -X 'GET' 'https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/latest' -H 'accept: application/json' | (TEMPVAR=$(jq -r '.id');echo $(($TEMPVAR + 1))))
+
 # Release setup
 mkdir package
 mkdir package/weatherbird-linux-amd64
