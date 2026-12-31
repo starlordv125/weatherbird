@@ -1,7 +1,5 @@
 #!/bin/bash
 
-RELEASE=$(curl -X 'GET' 'https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/latest' -H 'accept: application/json' | (TEMPVAR=$(jq -r '.id');echo $(($TEMPVAR + 1))))
-
 # Create tar archive
 cp target/release/weatherbird package/weatherbird-linux-amd64
 cp LICENSE package/weatherbird-linux-amd64
@@ -25,6 +23,8 @@ curl -X 'POST' \
 "tag_name": '"\"v$VERSION\""',
 "target_commitish": "main"
 }'
+
+RELEASE=$(curl -X 'GET' 'https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/latest' -H 'accept: application/json' | (TEMPVAR=$(jq -r '.id');echo $(($TEMPVAR + 1))))
 
 echo $RELEASE # debug
 # Upload binary
