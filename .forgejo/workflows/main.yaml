@@ -11,7 +11,7 @@ jobs:
     env:
       VERSION: "0.7.0-4"
       MESSAGE: "This is a recomp of weatherbird and is also being used to start fresh with more development, sha256sum will be used after the compilation which can be viewed and compared to the binary downloaded to ensure it is true to the source code."
-      #RELEASE: Check scripts/setup.sh
+      RELEASE: $(curl -X 'GET' 'https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/latest' -H 'accept: application/json' | (TEMPVAR=$(jq -r '.id');echo $(($TEMPVAR + 1))))
       API_KEY: ${{ secrets.API_KEY }}
     steps:
         - name: Checkout  # Clone git repository
