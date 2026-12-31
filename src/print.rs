@@ -100,7 +100,7 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|     /            /      |");
+                println!("|     {}            {}      |", "/".blue(), "/".blue());
                 println!("|                         |");
                 println!("|-------------------------|");
                 println!("Light rain");
@@ -114,8 +114,8 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|     /   /   /   /       |");
-                println!("|       /   /   /         |");
+                println!("|     {}       |", "/   /   /   /".blue());
+                println!("|       {}         |", "/   /   /".blue());
                 println!("|-------------------------|");
                 println!("Heavy rain");
             }
@@ -128,8 +128,8 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|      /     /    /       |");
-                println!("|     *     *    *        |");
+                println!("|      {}      |", "/     /     /".blue());
+                println!("|     *     *     *       |");
                 println!("|-------------------------|");
                 println!("Freezing rain");
             }
@@ -169,9 +169,9 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|     /              \\    |");
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
-                println!("|            /            |");
-                println!("|     /  /  /___  /  /    |");
-                println!("|      /  /    /   /  /   |");
+                println!("|            {}            |", "/".yellow());
+                println!("|     {}  {}  {}    |", "/  /".blue(), "/___".yellow(), "/  /".blue());
+                println!("|      {}    {}   {}   |", "/  /".blue(), "/".yellow(), "/  /".blue());
                 println!("|-------------------------|");
                 println!("Stormy");
             }
@@ -183,9 +183,9 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|     /              \\    |");
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
-                println!("|            /            |");
-                println!("|     o  o  /___     o    |");
-                println!("|      o       /   o      |");
+                println!("|            {}            |", "/".yellow());
+                println!("|     o  o  {}     o    |", "/___".yellow());
+                println!("|      o       {}   o      |", "/".yellow());
                 println!("|-------------------------|");
                 println!("Hail");
             }
