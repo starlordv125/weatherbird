@@ -24,10 +24,11 @@ curl -X 'POST' \
 "target_commitish": "main"
 }'
 
+echo $RELEASE # debug
 # Upload binary
 curl -X 'POST' \
 "https://forgejo.starlordv125.net/api/v1/repos/starlordv125/weatherbird/releases/$RELEASE/assets?name=weatherbird-linux-amd64.tar.gz" \
 -H 'accept: application/json' \
--H "authorization: token $API_KEY" \
+-H 'authorization: token '"$API_KEY" \
 -H 'Content-Type: multipart/form-data' \
 -F 'attachment=@./package/weatherbird-linux-amd64.tar.gz;type=text/x-dsrc'
