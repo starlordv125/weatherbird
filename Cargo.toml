@@ -30,8 +30,8 @@ panic = "abort"
 
 [package.metadata.generate-rpm]
 optional = "true"
-version = "0.7.0"
-release = 4
+version = "0.7.1"
+release = 1
 require-sh = false
 assets = [
     { source = "target/release/weatherbird", dest = "/bin/weatherbird", mode = "755" },
