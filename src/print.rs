@@ -1,31 +1,33 @@
+use colored::{self, Colorize};
+
 pub fn print_weather(code: u8, day: u8) {
     if (code == 0 || code == 1 || code == 2) && day == 1 {
         match code {
             0 => {
                 println!("\r|-------------------------|");
-                println!("|     \\       |      /    |");
-                println!("|      \\      |     /     |");
-                println!("|       ------------      |");
-                println!("|      /            \\     |");
-                println!("|  ___|              |___ |");
-                println!("|     |              |    |");
-                println!("|      \\____________/     |");
-                println!("|      /      |     \\     |");
-                println!("|     /       |      \\    |");
+                println!("|     {}       {}      {}    |", "\\".yellow(), "|".yellow(), "/".yellow());
+                println!("|      {}      {}     {}     |", "\\".yellow(), "|".yellow(), "/".yellow());
+                println!("|       {}      |", "------------".yellow());
+                println!("|      {}            {}     |", "/".yellow(), "\\".yellow());
+                println!("|  {}              {} |", "___|".yellow(), "|___".yellow());
+                println!("|     {}              {}    |", "|".yellow(), "|".yellow());
+                println!("|      {}     |", "\\____________/".yellow());
+                println!("|      {}      {}     {}     |", "/".yellow(), "|".yellow(), "\\".yellow());
+                println!("|     {}       {}      {}    |", "/".yellow(), "|".yellow(), "\\".yellow());
                 println!("|-------------------------|");
                 println!("Sunny");
             }
             1 | 2 => {
                 println!("\r|-------------------------|");
-                println!("|     \\       |      /    |");
-                println!("|      \\      |     /     |");
-                println!("|       ------------      |");
-                println!("|      /            \\     |");
-                println!("|  ___|           _/-\\___ |");
-                println!("|     |_         /_____\\  |");
-                println!("|    _/ \\___________/     |");
-                println!("|   /     \\   |     \\     |");
-                println!("|  /______/   |      \\    |");
+                println!("|     {}       {}      {}    |", "\\".yellow(), "|".yellow(), "/".yellow());
+                println!("|      {}      {}     {}     |", "\\".yellow(), "|".yellow(), "/".yellow());
+                println!("|       {}      |", "------------".yellow());
+                println!("|      {}            {}     |", "/".yellow(), "\\".yellow());
+                println!("|  {}           _/-\\_{} |", "___|".yellow(), "__".yellow());
+                println!("|     {}_         /_____\\  |", "|".yellow());
+                println!("|    _/ \\_{}     |", "__________/".yellow());
+                println!("|   /     \\   {}     {}     |", "|".yellow(), "\\".yellow());
+                println!("|  /______/   {}      {}    |", "|".yellow(), "\\".yellow());
                 println!("|-------------------------|");
                 println!("Partly cloudy");
             }
@@ -98,7 +100,7 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|     /            /      |");
+                println!("|     {}            {}      |", "/".blue(), "/".blue());
                 println!("|                         |");
                 println!("|-------------------------|");
                 println!("Light rain");
@@ -112,8 +114,8 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|     /   /   /   /       |");
-                println!("|       /   /   /         |");
+                println!("|     {}       |", "/   /   /   /".blue());
+                println!("|       {}         |", "/   /   /".blue());
                 println!("|-------------------------|");
                 println!("Heavy rain");
             }
@@ -126,8 +128,8 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
                 println!("|                         |");
-                println!("|      /     /    /       |");
-                println!("|     *     *    *        |");
+                println!("|      {}      |", "/     /     /".blue());
+                println!("|     *     *     *       |");
                 println!("|-------------------------|");
                 println!("Freezing rain");
             }
@@ -167,9 +169,9 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|     /              \\    |");
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
-                println!("|            /            |");
-                println!("|     /  /  /___  /  /    |");
-                println!("|      /  /    /   /  /   |");
+                println!("|            {}            |", "/".yellow());
+                println!("|     {}  {}  {}    |", "/  /".blue(), "/___".yellow(), "/  /".blue());
+                println!("|      {}    {}   {}   |", "/  /".blue(), "/".yellow(), "/  /".blue());
                 println!("|-------------------------|");
                 println!("Stormy");
             }
@@ -181,9 +183,9 @@ pub fn print_weather(code: u8, day: u8) {
                 println!("|     /              \\    |");
                 println!("|    /                \\   |");
                 println!("|   |__________________|  |");
-                println!("|            /            |");
-                println!("|     o  o  /___     o    |");
-                println!("|      o       /   o      |");
+                println!("|            {}            |", "/".yellow());
+                println!("|     o  o  {}     o    |", "/___".yellow());
+                println!("|      o       {}   o      |", "/".yellow());
                 println!("|-------------------------|");
                 println!("Hail");
             }

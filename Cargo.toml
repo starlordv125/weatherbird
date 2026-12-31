@@ -1,6 +1,6 @@
 [package]
 name = "weatherbird"
-version = "0.7.0-4"
+version = "0.7.1-1"
 edition = "2024"
 authors = [
     "Cameron Reynolds <cameron@starlordv125.net>",
@@ -17,6 +17,7 @@ license = "GPLv3"
 
 [dependencies]
 chrono = "0.4.45"
+colored = "3.1.1"
 serde = { version = "1.0.228", features = ["derive"] }
 toml = "1.1.2"
 ureq = { version = "3.3.0", features = ["json"] }

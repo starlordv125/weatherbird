@@ -1,4 +1,5 @@
 # Weatherbird
+[![Latest Release](https://forgejo.starlordv125.net/starlordv125/weatherbird/badges/release.svg)](https://forgejo.starlordv125.net/starlordv125/weatherbird/releases/)
 
 ### A command line weather program made to set up once and be simple
 
